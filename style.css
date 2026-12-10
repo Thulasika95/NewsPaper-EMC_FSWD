@@ -1,0 +1,129 @@
+* {
+    margin: 0;
+}
+
+body {
+    background: linear-gradient(to right, white, rgb(202, 228, 202));
+}
+
+header {
+    display: flex;
+    padding: 20px;
+    justify-content: space-between;
+    align-items: center;
+    background: linear-gradient(to right, white, rgb(195, 226, 195));
+}
+
+.head_left_div {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.head_left_div > img {
+    width: 100px;
+    border: 2px solid black;
+    border-radius: 50px;
+}
+
+.head_left_heding > h1 {
+    font-size: 60px;
+    padding: 10px;
+}
+
+.head_left_heding > span {
+    padding: 10px;
+    border-left: 1px solid rgb(207, 231, 209);
+}
+
+nav > a {
+    padding: 15px;
+    text-decoration: none;
+    color: black;
+}
+
+nav > a:hover {
+    text-decoration: underline;
+}
+
+.first_row {
+    display: flex;
+    justify-content: space-around;
+    padding: 50px;
+}
+
+.left_side {
+    width: 60%;
+    border-right: 1px solid black;
+    padding: 20px;
+}
+
+.right_side {
+    padding: 20px;
+    width: 60%;
+    border-left: 1px solid black;
+}
+
+.left_side  > img, .right_side > img {
+    width: 100%;
+    height: 60%;
+}
+
+.second_row {
+    margin: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 30px;
+    border-top: 5px dotted rgb(93, 104, 77);
+}
+
+.second_row > h2 {
+    padding: 20px;
+}
+
+.form {
+    margin-top: 20px;
+    padding: 50px 200px;
+    border: 5px solid rgb(166, 182, 166);
+    border-radius: 50px;
+}
+
+.form > div {
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+}
+
+.form > div > label {
+    padding: 5px;
+}
+
+.form > div > input {
+    padding: 20px;
+    border-radius: 20px;
+}
+
+.form > div > select,  .form > div > select > option{
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.form > div > button {
+    padding: 20px;
+    border-radius: 30px;
+    background: linear-gradient(to right, rgb(210, 228, 186), rgb(152, 241, 152));
+    cursor: pointer;
+}
+
+footer {
+    background: linear-gradient(to right, white, rgb(195, 226, 195));
+    display: flex;
+    justify-content: space-between;
+    padding: 40px 150px;
+    border-top: 0.5px solid rgb(204, 219, 204);
+}
+
+footer > div {
+    display: flex;
+    flex-direction: column;
+}
